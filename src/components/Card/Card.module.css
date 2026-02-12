@@ -1,0 +1,45 @@
+.cards {
+  background-color: #66666681;
+  height: auto;
+  width: 70vh;
+  margin-top: 5vh;
+  padding: 3vh;
+  border: 1 solid white;
+  border-radius: 10px;
+  color: rgb(219, 219, 219);
+  display: flex;
+  flex-direction: column;
+}
+
+.cards h1 {
+  font-size: large;
+  margin-bottom: 1vh;
+}
+.cards p {
+  font-size: small;
+}
+
+.cards button {
+  background-color: springgreen;
+  border: none;
+  border-radius: 10;
+  padding: 0.5vh;
+  margin-top: 5vh;
+}
+
+.spam {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1vh;
+}
+
+.spam p {
+  background-color: black;
+  color: white;
+  padding: 1vh;
+  border-radius: 30;
+}
+
+.spam span {
+  font-size: larger;
+}
